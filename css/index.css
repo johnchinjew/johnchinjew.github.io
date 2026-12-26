@@ -53,8 +53,8 @@ main {
   width: 48px;
   height: 48px;
   background-color: #c4f2ce;
-  background-image: url("/img/icon.png");
-  background-size: 75%;
+  background-image: url("/img/me.webp");
+  background-size: 100%;
   background-position: center center;
   background-repeat: no-repeat;
   border-radius: 48px;
